@@ -1,2 +1,2 @@
 # himti-bootcamp-finpro
-final project bootcamp HIMTI
+HIMTI bootcam learning project about financial prediction using S&P500
